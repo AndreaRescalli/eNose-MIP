@@ -1,0 +1,5 @@
+../Core/Src/R_driver.c:44:6:DAC_Init	8	static
+../Core/Src/R_driver.c:61:10:measure_Voltage	16	static
+../Core/Src/R_driver.c:99:6:update_mux_res	16	static
+../Core/Src/R_driver.c:151:6:mux_resistance	16	static
+../Core/Src/R_driver.c:171:6:optimize_mux_res	16	static

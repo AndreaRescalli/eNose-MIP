@@ -1,0 +1,4 @@
+../Core/Src/Hydraulic_System.c:19:6:PumpIN	1
+../Core/Src/Hydraulic_System.c:27:6:PumpOUT	1
+../Core/Src/Hydraulic_System.c:35:6:ValveIN	1
+../Core/Src/Hydraulic_System.c:43:6:ValveOUT	1

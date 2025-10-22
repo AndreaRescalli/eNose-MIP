@@ -1,0 +1,7 @@
+../Core/Src/Interrupts.c:45:6:HAL_UART_RxCpltCallback	16	static
+../Core/Src/Interrupts.c:60:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/Interrupts.c:84:6:HAL_ADC_ConvCpltCallback	16	static
+../Core/Src/Interrupts.c:100:6:Reset_TIMER	8	static
+../Core/Src/Interrupts.c:115:6:HAL_I2C_MasterTxCpltCallback	16	static
+../Core/Src/Interrupts.c:128:6:HAL_I2C_MasterRxCpltCallback	16	static
+../Core/Src/Interrupts.c:141:6:HAL_UART_TxCpltCallback	16	static

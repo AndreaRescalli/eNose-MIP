@@ -1,0 +1,6 @@
+../Core/Src/BME280_I2C_Interface.c:14:18:BME280_I2C_Interface_Start	1
+../Core/Src/BME280_I2C_Interface.c:23:18:BME280_I2C_Interface_Stop	1
+../Core/Src/BME280_I2C_Interface.c:34:18:BME280_I2C_Interface_ReadRegister	5
+../Core/Src/BME280_I2C_Interface.c:78:18:BME280_I2C_Interface_ReadRegisterMulti	5
+../Core/Src/BME280_I2C_Interface.c:123:18:BME280_I2C_Interface_WriteRegister	3
+../Core/Src/BME280_I2C_Interface.c:150:18:BME280_I2C_Interface_WriteRegisterMulti	3

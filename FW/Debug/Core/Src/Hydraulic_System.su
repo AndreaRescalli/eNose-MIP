@@ -1,0 +1,4 @@
+../Core/Src/Hydraulic_System.c:19:6:PumpIN	16	static
+../Core/Src/Hydraulic_System.c:27:6:PumpOUT	16	static
+../Core/Src/Hydraulic_System.c:35:6:ValveIN	16	static
+../Core/Src/Hydraulic_System.c:43:6:ValveOUT	16	static
